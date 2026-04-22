@@ -13,6 +13,7 @@ namespace ConsoleApp1
         {
 
 
+
             using (var context = new AppDbContext())
             {
                 var author1 = new Author { FName = "John", LName = "Doe" };
